@@ -1,7 +1,7 @@
 const http = require("node:http");
 
-const message = "Version 2";
-const color = ;
+const message = "Version 3";
+const color = "#2b8a3e";
 
 http
   .createServer((request, response) => {
