@@ -1,0 +1,9 @@
+{
+  "name": "tir-demo-site",
+  "private": true,
+  "scripts": {
+    "build": "node --check server.js",
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=22" }
+}
